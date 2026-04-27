@@ -22,17 +22,11 @@ This project analyzes customer churn behavior using a telecom dataset. The goal 
 
 
 
-## 📈 Dashboard Preview
-
-![Dashboard]("C:\Users\ADMIN\Pictures\Screenshots\cca-dashboard.png")
-
-
-
 ## 📁 Project Structure
 
 * `data/` → Cleaned dataset
 * `dashboard/` → Power BI file (.pbix)
-* `images/` → Dashboard screenshots
+* `images/` → Dashboard screenshot
 
 
 
